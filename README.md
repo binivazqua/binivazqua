@@ -1,51 +1,44 @@
-### 🦕
-
 <img src="https://raw.githubusercontent.com/binivazqua/binivazqua/main//newhi.svg" width="100%" />
 
-<p align="center">
-  🧠 signal processing & BCI researcher · 🎙️ voice-AI builder · 🤖 robotics engineering student · 💜 STEMinist
-</p>
+# Hi, I'm Bini 👋
 
----
+**I turn signals into things that work in the physical world.**
+🧠 Signal processing & BCI researcher · 🎙️ Voice-AI builder · 🤖 Robotics engineering student · 🏆 3x+ MLH Hack Winner · 💜 STEMinist
 
-I'm Biniza "Bini" Vázquez, studying B.S. in Robotics and Digital Systems Engineering at **Tecnológico de Monterrey** (Entrepreneurial Talent Scholarship, top 1.6% LATAM applicants).
+I'm a Robotics & Digital Systems Engineering student at Tecnológico de Monterrey (Entrepreneurial Talent Scholarship).
 
-My work lives at the intersection of **signal processing, embedded systems, and applied AI** — from EEG/EMG pipelines to real-time voice classification.
+I started programming in high school. On my FRC team, as programming captain, I worked with actuators and some vision, and found what I love most: taking AI out of the screen and into the physical world. Since then my focus has narrowed to signal processing, because everything is a signal. EEG, EMG, a voice on a phone call: it's all information waiting to be interpreted. What I care about is making that interpretation robust, not just impressive in a demo.
 
-🥇 **1st place, Altur Voice-AI Hackathon** — led the prosodic-feature branch of **Chori**, a multi-branch voice-classification pipeline (prosodic + spectral) for debt-collection call-center audio.
+## 🧠 My current full-time: Sandhi Interface
 
-🧠 Founder of **Sandhi Interface**, independent EEG research on whether Readiness Potential attenuation can mark compulsive automaticity as an early OCD biomarker — own 8-channel acquisition stack, MNE-Python analysis pipeline.
+I founded and lead Sandhi, independent EEG research on whether Readiness Potential attenuation can mark compulsive automaticity as an early OCD biomarker.
 
-🔬 Research Associate & first author at **ThinkNeuro SRIP**, bibliometric analysis of 169 studies on neurodevelopmental disorders, presented at the NRCP Symposium.
+- Built my own 8-channel EEG acquisition stack
+- MNE-Python analysis pipeline: filtering, Welch PSD, statistical validation
+- Goal: a robust, reproducible signal, not a result that only looks good once
 
----
+## 🏆 Hackathons & builds
 
-### 🛠️ what I work with
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cpp" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode" />
-</p>
+- 🎙️ **Chori** (1st place, Altur Voice-AI Hackathon): I led the team and the prosodic-feature branch of a prosodic + spectral voice-classification pipeline for debt-collection call audio. We chose robustness over headline accuracy.
+- ⚡ **Tecovolt** (2nd place, Talent Land): edge AI for real-time electrical anomaly detection, 3 parallel INT8-quantized models on Arduino Uno Q.
+- 🧠 **SSVEP BCI pipeline** (BR41N.IO Hackathon): end-to-end EEG classification (8–15 Hz) with a CCA/FBCCA + eTRCA ensemble.
+- 🦾 **Morfo Prosthetics** (co-founder & lead dev, 2022–2025): EMG-controlled bionic prosthetics on ESP32, with a Flutter rehab platform.
 
-**Signal & ML:** scikit-learn, MNE-Python, NumPy/SciPy, CCA/FBCCA, eTRCA, Edge Impulse (INT8 quantization)
+## 🔬 Research
+
+- **ThinkNeuro SRIP** (Research Associate, first author): bibliometric analysis of 169 studies on neurodevelopmental disorders, presented at the NRCP Symposium.
+
+## 🛠️ Toolbox
+
+**Signal processing:** MNE-Python, NumPy/SciPy, filtering, FFT, Welch PSD, CCA/FBCCA, eTRCA
+**ML & edge:** scikit-learn, Edge Impulse (INT8 quantization)
 **Embedded:** ESP32, Arduino, Raspberry Pi, BLE
 
----
+## 🌱 Beyond the code
 
-### ⚡ recent builds
-- 🎙️ **Chori** — prosodic + spectral voice-classification pipeline (Altur Voice-AI Hackathon, 1st place)
-- ⚡ **Tecovolt** — edge AI system for real-time electrical anomaly detection, 3 parallel INT8-quantized models on Arduino Uno Q, sub-millisecond on-device inference (Talent Land, 2nd place)
-- 🧠 **SSVEP BCI pipeline** — end-to-end EEG classification (8–15 Hz), CCA/FBCCA + eTRCA ensemble (BR41N.IO Hackathon)
-- 🦾 **Morfo Prosthetics** — EMG-controlled bionic prosthetics on ESP32 with a Flutter rehab platform (co-founder & lead dev, 2022–2025)
+I mentor, started a robotics team for kids, and write about being human in the loop on Substack: [@binivazqua](https://substack.com/@binivazqua).
 
----
-
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/biniza-vazquez) · ✍️ I also write on Substack [@binivazqua]
-🌊 still blonded
+📫 [LinkedIn](https://www.linkedin.com/in/biniza-vazquez) · still blonded 🌊
 
 <p></p>
 <b>My GitHub Stats</b>
