@@ -1,9 +1,8 @@
 <img src="https://raw.githubusercontent.com/binivazqua/binivazqua/main//newhi.svg" width="100%" />
 
-# Hi, I'm Bini 👋
+🧠 Signal processing & BCI researcher · 🤖 Robotics engineering student · 🏆 3x+ MLH Hack Winner · 💜 STEMinist
 
 **I turn signals into things that work in the physical world.**
-🧠 Signal processing & BCI researcher · 🎙️ Voice-AI builder · 🤖 Robotics engineering student · 🏆 3x+ MLH Hack Winner · 💜 STEMinist
 
 I'm a Robotics & Digital Systems Engineering student at Tecnológico de Monterrey (Entrepreneurial Talent Scholarship).
 
