@@ -39,7 +39,7 @@ I founded and lead Sandhi, independent EEG research on whether Readiness Potenti
 
 I mentor, started a robotics team for kids, and write about being human in the loop on Substack: [@binivazqua](https://substack.com/@binivazqua).
 
-📫 [LinkedIn](https://www.linkedin.com/in/biniza-vazquez) · still blonded 🌊
+📫 [LinkedIn](https://www.linkedin.com/in/biniza-vazquez) · 📄 [CV](https://github.com/binivazqua/binivazqua/blob/main/cv.pdf) · still blonded 🌊
 
 <p></p>
 <b>My GitHub Stats</b>
